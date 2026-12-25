@@ -9,7 +9,7 @@
  * Copyright (c) 2011 ~ 2017 Shenzhen HXHG. All rights reserved.
  */
 
-#define JPUSH_VERSION_NUMBER 6.3.1
+#define JPUSH_VERSION_NUMBER 6.4.0
 
 #import <Foundation/Foundation.h>
 
@@ -22,6 +22,7 @@ NS_ASSUME_NONNULL_BEGIN
 @class UNNotificationSettings;
 @class UNNotificationRequest;
 @class UNNotification;
+@class UNNotificationResponse;
 @class UIView;
 @protocol JPUSHRegisterDelegate;
 @protocol JPUSHGeofenceDelegate;
@@ -318,6 +319,11 @@ typedef NS_ENUM(NSUInteger, JPAuthorizationStatus) {
  * @abstract 处理收到的 APNs 消息
  */
 + (void)handleRemoteNotification:(NSDictionary *)remoteInfo;
+
+/// Pass the notification response received in scene:willConnectToSession:options:.
+/// A nil response is ignored. Use the Scene session's persistentIdentifier.
++ (void)handleSceneNotificationResponse:(nullable UNNotificationResponse *)response
+                      sessionIdentifier:(nullable NSString *)sessionIdentifier API_AVAILABLE(ios(13.0));
 
 /*!
  * @abstract  向极光服务器提交Token

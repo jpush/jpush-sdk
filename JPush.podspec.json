@@ -1,6 +1,6 @@
 {
   "name": "JPush",
-  "version": "6.3.1",
+  "version": "6.4.0",
   "summary": "Offically supported JPush iOS SDK Pod. 官方支持的极光推送SDK. ",
   "description": "Offically supported JPush iOS SDK Pod. 官方支持的极光推送SDK. \n集成详情请访问官方文档网站：http://docs.jiguang.cn ",
   "homepage": "http://www.jiguang.cn/",
@@ -16,7 +16,7 @@
   },
   "source": {
     "git": "https://github.com/jpush/jpush-sdk.git",
-    "branch": "customer/uts-static-framework-6.3.1"
+    "branch": "customer/uts-static-framework-6.4.0"
   },
   "vendored_frameworks": "JPush.xcframework",
   "frameworks": [
